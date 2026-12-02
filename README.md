@@ -15,8 +15,7 @@ src/
   proxyManager.js  # Round-robin / random proxy rotation & {session} support
   tmviewClient.js  # Cookie priming, TMview search POST, IP-echo check
   app.js           # Express routes & input validation
-  server.js        # Local HTTP server
-  lambda.js        # AWS Lambda + API Gateway handler (serverless-http)
+  server.js        # Express HTTP server entrypoint
 ```
 
 ## Local Setup
